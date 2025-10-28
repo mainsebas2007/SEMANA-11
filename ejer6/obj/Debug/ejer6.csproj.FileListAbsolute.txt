@@ -1,0 +1,7 @@
+C:\Users\UPN\Downloads\FINAL_SEMANA_11\ejer6\bin\Debug\ejer6.exe.config
+C:\Users\UPN\Downloads\FINAL_SEMANA_11\ejer6\bin\Debug\ejer6.exe
+C:\Users\UPN\Downloads\FINAL_SEMANA_11\ejer6\bin\Debug\ejer6.pdb
+C:\Users\UPN\Downloads\FINAL_SEMANA_11\ejer6\obj\Debug\ejer6.csproj.AssemblyReference.cache
+C:\Users\UPN\Downloads\FINAL_SEMANA_11\ejer6\obj\Debug\ejer6.csproj.CoreCompileInputs.cache
+C:\Users\UPN\Downloads\FINAL_SEMANA_11\ejer6\obj\Debug\ejer6.exe
+C:\Users\UPN\Downloads\FINAL_SEMANA_11\ejer6\obj\Debug\ejer6.pdb

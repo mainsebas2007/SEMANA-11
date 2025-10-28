@@ -1,0 +1,7 @@
+C:\Users\UPN\Downloads\FINAL_SEMANA_11\Letra_Vocal\bin\Debug\Letra_Vocal.exe.config
+C:\Users\UPN\Downloads\FINAL_SEMANA_11\Letra_Vocal\bin\Debug\Letra_Vocal.exe
+C:\Users\UPN\Downloads\FINAL_SEMANA_11\Letra_Vocal\bin\Debug\Letra_Vocal.pdb
+C:\Users\UPN\Downloads\FINAL_SEMANA_11\Letra_Vocal\obj\Debug\Letra_Vocal.csproj.AssemblyReference.cache
+C:\Users\UPN\Downloads\FINAL_SEMANA_11\Letra_Vocal\obj\Debug\Letra_Vocal.csproj.CoreCompileInputs.cache
+C:\Users\UPN\Downloads\FINAL_SEMANA_11\Letra_Vocal\obj\Debug\Letra_Vocal.exe
+C:\Users\UPN\Downloads\FINAL_SEMANA_11\Letra_Vocal\obj\Debug\Letra_Vocal.pdb

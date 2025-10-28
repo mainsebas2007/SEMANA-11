@@ -1,0 +1,121 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\UPN\\Downloads\\FINAL_SEMANA_11\\SEMANA11_C\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3F633375-4440-4E0C-A3B0-A524A364275E}|..\\ejer7\\ejer7.csproj|c:\\users\\upn\\downloads\\final_semana_11\\ejer7\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86E7E39B-01E2-4A2D-9BDF-0FBAB8D99217}|..\\ejer6\\ejer6.csproj|c:\\users\\upn\\downloads\\final_semana_11\\ejer6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC15C50F-00C2-4F74-8624-769BDBE5E414}|..\\ejer5\\ejer5.csproj|c:\\users\\upn\\downloads\\final_semana_11\\ejer5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACB31C18-2743-4F34-8D6F-0E94E4115E1B}|..\\ejer4\\ejer4.csproj|c:\\users\\upn\\downloads\\final_semana_11\\ejer4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B336B8B-A9ED-4FC6-A3B1-D89A2004C61B}|..\\ejer3\\ejer3.csproj|c:\\users\\upn\\downloads\\final_semana_11\\ejer3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6BF2155-0DAB-40D8-B3F8-1F8FEF4A983D}|SEMANA11_C.csproj|c:\\users\\upn\\downloads\\final_semana_11\\semana11_c\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6BF2155-0DAB-40D8-B3F8-1F8FEF4A983D}|SEMANA11_C.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Downloads\\FINAL_SEMANA_11\\ejer7\\Program.cs",
+              "RelativeDocumentMoniker": "..\\ejer7\\Program.cs",
+              "ToolTip": "C:\\Users\\UPN\\Downloads\\FINAL_SEMANA_11\\ejer7\\Program.cs",
+              "RelativeToolTip": "..\\ejer7\\Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAowBsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T20:52:44.683Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Downloads\\FINAL_SEMANA_11\\ejer6\\Program.cs",
+              "RelativeDocumentMoniker": "..\\ejer6\\Program.cs",
+              "ToolTip": "C:\\Users\\UPN\\Downloads\\FINAL_SEMANA_11\\ejer6\\Program.cs",
+              "RelativeToolTip": "..\\ejer6\\Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwCAAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T20:31:47.455Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Downloads\\FINAL_SEMANA_11\\ejer5\\Program.cs",
+              "RelativeDocumentMoniker": "..\\ejer5\\Program.cs",
+              "ToolTip": "C:\\Users\\UPN\\Downloads\\FINAL_SEMANA_11\\ejer5\\Program.cs",
+              "RelativeToolTip": "..\\ejer5\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T20:23:08.81Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Downloads\\FINAL_SEMANA_11\\ejer4\\Program.cs",
+              "RelativeDocumentMoniker": "..\\ejer4\\Program.cs",
+              "ToolTip": "C:\\Users\\UPN\\Downloads\\FINAL_SEMANA_11\\ejer4\\Program.cs",
+              "RelativeToolTip": "..\\ejer4\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T20:15:26.709Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Downloads\\FINAL_SEMANA_11\\ejer3\\Program.cs",
+              "RelativeDocumentMoniker": "..\\ejer3\\Program.cs",
+              "ToolTip": "C:\\Users\\UPN\\Downloads\\FINAL_SEMANA_11\\ejer3\\Program.cs",
+              "RelativeToolTip": "..\\ejer3\\Program.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA1wBwAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T20:10:43.343Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Downloads\\FINAL_SEMANA_11\\SEMANA11_C\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\UPN\\Downloads\\FINAL_SEMANA_11\\SEMANA11_C\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T19:44:05.254Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
